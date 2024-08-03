@@ -1,4 +1,4 @@
-# ModPE
+# GameWebAssembly
 
 maabara
 ===========
